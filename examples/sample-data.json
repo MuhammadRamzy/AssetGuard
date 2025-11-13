@@ -1,0 +1,59 @@
+{
+  "components": [
+    {
+      "componentId": "COMP-001",
+      "componentName": "Main Bearing Assembly",
+      "assetId": "ASSET-001",
+      "componentType": "Bearing",
+      "installationDate": "2023-01-15T00:00:00Z",
+      "expectedLifespanCycles": 50000,
+      "expectedLifespanDays": 730,
+      "status": "active"
+    },
+    {
+      "componentId": "COMP-002",
+      "componentName": "Hydraulic Pump Motor",
+      "assetId": "ASSET-002",
+      "componentType": "Motor",
+      "installationDate": "2023-03-20T00:00:00Z",
+      "expectedLifespanCycles": 100000,
+      "expectedLifespanDays": 1095,
+      "status": "active"
+    },
+    {
+      "componentId": "COMP-003",
+      "componentName": "Cooling Fan Assembly",
+      "assetId": "ASSET-001",
+      "componentType": "Fan",
+      "installationDate": "2022-11-10T00:00:00Z",
+      "expectedLifespanCycles": 30000,
+      "expectedLifespanDays": 365,
+      "status": "active"
+    }
+  ],
+  "usageUpdates": [
+    {
+      "componentId": "COMP-001",
+      "cycles": 150,
+      "temperature": 75.5,
+      "load": 85.2,
+      "vibration": 4.8
+    },
+    {
+      "componentId": "COMP-002",
+      "cycles": 200,
+      "temperature": 68.3,
+      "load": 72.1,
+      "vibration": 3.2
+    }
+  ],
+  "maintenanceSchedules": [
+    {
+      "componentId": "COMP-001",
+      "maintenanceType": "inspection",
+      "scheduledDate": "2024-02-15T08:00:00Z",
+      "priority": "medium"
+    }
+  ]
+}
+
